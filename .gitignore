@@ -1,0 +1,48 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+dist/
+build/
+.next/
+frontend/dist/
+
+# Database
+backend/cms_app.db
+backend/cms_app.db-shm
+backend/cms_app.db-wal
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+backend/app/__pycache__/
+
+# Logs
+*.log
+logs/
+backend/*.log
+
+# OS generated
+.DS_Store
+Thumbs.db
+.qodo/
+
+# Docker
+docker-compose.override.yml
+
